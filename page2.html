@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>JAVA SCRIPT STARTS FROM THE SETS </p>
+
+    <p id="demo"></p>
+    <p id="da"></p>
+    <p id="db"></p>
+    <p id="dc"></p>
+    <p id="dd"></p>
+
+    <h1>ADVANCED JAVA SCRIPT START FROM HERE</h1>
+    <p id="de"></p>
+
+    <button onclick="showFirst()" ondblclick="showSecond()">ClickME</button>
+
+    <hr>
+    <p onmousedown="colorChange01()" id="colorc" onmouseup="colorChange02()" onmouseover="hoverD()" onmouseout="outD()">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Distinctio minima, quisquam dolor nemo ut dolorem
+        corporis adipisci enim molestiae quasi nobis, nam in? Sapiente illo iste velit placeat harum tempore!</p>
+
+    <hr>
+    <h1>form</h1>
+
+    <form id="myForm">
+        <label for="">Name:</label>
+        <input type="text" id="name">
+        <input type="submit" value="Submit">
+    </form>
+
+    <hr>
+    <h1>ON CHANGE EVENT</h1>
+
+    <p id="demo"></p>
+
+    <select id="city" onchange="showCity()">
+        <option value="">Select City</option>
+        <option value="Paris">Paris</option>
+        <option value="London">London</option>
+        <option value="Islamabad">Islamabad</option>
+    </select>
+
+
+
+
+
+
+    <script>
+        const numbers = new Set([10, 20, 30, 10, 20]);
+        document.getElementById("dd").innerHTML = "The duplicate numbers are ignored in Sets: " + Array.from(numbers);
+
+        // Display message and convert Set to array for readable output
+        // document.write("The duplicate numbers are ignored in Sets: " + Array.from(numbers));
+
+
+
+        const letters = new Set(["a", "b", "c"]);
+
+        // Add a new Element
+        letters.add("d");
+        letters.add("e");
+        letters.add("f");
+        letters.add("j");
+
+        // Display set.size
+        document.getElementById("demo").innerHTML = "The set has " + letters.size + " values.";
+
+
+
+        const letter = new Set(["a", "b", "c"]);
+        let texts = "";
+        for (let x of letter) {
+            texts += x + "<br>";
+        }
+        document.getElementById("da").innerHTML = texts
+
+
+        const lette = new Set(["a", "b", "c", 'd']);
+
+        // Does the Set contain "d"?
+        answer = lette.has("d");
+        answer = lette.has("e");
+        document.getElementById("db").innerHTML = "The answer is " + answer;
+
+
+        const alphabets = new Set(["a", "b", "c"]);
+        let text = "";
+        alphabets.forEach(function (value) {
+            text += value + "<br>";
+        })
+        document.getElementById("dc").innerHTML = "for each loop is run for every alphabets in the loops for one time  <br>" + text + "<br>"
+
+        // function yasin() {
+        //     document.write("hello my name is khan <br>")
+        // }
+        // yasin();
+        // yasin();
+        // yasin();
+        // yasin();
+
+        function showFirst() {
+            document.getElementById("de").innerHTML = "Single Click"
+        }
+        function showSecond() {
+            document.getElementById("de").innerHTML = "Double click"
+        }
+
+        function colorChange01() {
+            document.getElementById("colorc").style.color = "red";
+        }
+        function colorChange02() {
+            document.getElementById("colorc").style.color = "black"
+        }
+        function hoverD() {
+            document.getElementById("colorc").style.color = "green";
+
+        }
+        function outD() {
+            document.getElementById("colorc").style.color = "pink";
+        }
+
+        document.getElementById("myForm").addEventListener("submit", function (event) {
+            event.preventDefault(); // stops page reload
+            alert("Form submitted completely!");
+        });
+
+        function showCity() {
+            let city = document.getElementById("city").value;
+            document.getElementById("demo").innerHTML = "You selected: " + city;
+        }
+
+
+
+
+
+
+
+
+
+    </script>
+
+
+
+</body>
+
+</html>

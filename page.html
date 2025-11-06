@@ -1,0 +1,449 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>HTML PAGE</h1>
+    <P>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto, ullam! Blanditiis, eaque suscipit. Ad hic praesentium animi. Neque tempora perferendis illo quaerat, totam rerum eveniet inventore, laborum deleniti molestias alias.
+
+    </P>
+    <button type="button"
+onclick="document.getElementById('demo').innerHTML = Date()">
+Click me to display Date and Time.</button>
+
+<p id="demo"></p>
+    <script>
+        document.write("hello my name is khan")
+        
+    </script>
+    
+</body>
+</html> -->
+
+<!-- <!DOCTYPE html>
+<html>
+  <body>
+    <h2>JavaScript Example</h2>
+    <button onclick="greet()">Click Me</button>
+
+    <script>
+      function greet() {
+        alert("Hello, Yasin! Welcome to JavaScript.");
+      }
+    </script>
+  </body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>java script button exaple </h1>
+    <p><button onclick="greet()">Click me <br></button></p>
+    <p><button onclick="lobe()">Push it</button></p>
+       <p id="demo">Hello, Yasin!</p>
+       <button onclick="changeText()">Click Me</button>
+
+    <script>
+         function changeText(){
+            document.getElementById("demo").innerHTML = "Hi!";
+        }
+
+        function greet() {
+            alert("hello my name is yasin khan")
+        }
+        function lobe() {
+            alert("push and pull")
+        }
+
+        // FOR GOING INSIDE HTML PAGE WE USED THIS
+        console.log("Hello from JS");
+        console.log("hello i am going inside the page <br>")
+        
+        document.write("this function is used for direct write on html page");
+        document.getElementById("demo").innerHTML = "Hi!";
+       
+    </script>
+
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Button Example</title>
+</head>
+
+<body>
+    <h1>JavaScript Button Example</h1>
+
+    <p><button onclick="greet()">Click me</button></p>
+    <p><button onclick="lobe()">Push it</button></p>
+
+    <p id="demo">Mustafa</p>
+    <button onclick="changeText()">Change Text</button>
+
+    <p id="insertText"></p>
+    <button onclick="insert()">Insert Message</button>
+    <!-- 
+    VARIABLES -->
+    <p>Examples of variable</p>
+    <P id="lo"></P>
+    <p id="po"></p>
+    <p id="profile"></p>
+    <p id="jo">MY ID</p>
+    <button onclick="plo()">Click Detail</button>
+    <h1>the cars data</h1>
+    <p id="hell"></p>
+    <h1>Names </h1>
+
+    <p id="mp"></p>
+    <!-- 
+    IF ELSE -->
+
+    <h2>for loops</h2>
+    <p id="lop"></p>
+    <p id="tex"></p>
+    <p id="nu"></p>
+    <p id="fix"></p>
+    <!-- 
+    BREAK -->
+    <p id="do"></p>
+    <!-- LENGTH OF TEXT -->
+    <p id="t"></p>
+    <!-- 
+     FUNCTIONS -->
+    <p id="fu"></p>
+
+    <!-- OBEJECT -->
+    <p id="ca"></p>
+
+    <!-- Date -->
+    <p id="da"></p>
+
+    <!-- Arrays -->
+     <p id="lp"></p>
+
+
+
+
+
+    <script>
+        // Change text inside the element with id="demo"
+        function changeText() {
+            document.getElementById("demo").innerHTML = "Yasin khan";
+        }
+
+        // Show alert message
+        function greet() {
+            alert("Hello! My name is Yasin Khan.");
+        }
+
+        // Another alert example
+        function lobe() {
+            alert("Push and pull!");
+        }
+
+        // Insert new content into the page dynamically
+        function insert() {
+            document.getElementById("insertText").innerHTML = "This text was inserted using JavaScript and doing by yasin !";
+        }
+
+        // Print messages in the console
+        console.log("Hello from JS");
+        console.log("This message is printed inside the console");
+
+        // Directly write into the HTML document (not recommended often)
+        document.write("This function is used to write directly on the HTML page<br>");
+
+        // Change paragraph text
+        // document.getElementById("demo").innerHTML = "Hello";
+
+        // VARIABLE
+        let x = 10;
+        let y = 15;
+        let z = x + y;
+        document.getElementById("lo").innerHTML = "The value of z is " + z;
+        let a = 2;
+        let b = 3;
+        let c = a + b;
+        document.getElementById("po").innerHTML = "the additon of this a b is " + c
+
+        //          let name = "Yasin";
+        // const country = "Pakistan";
+        // var age = 24;
+
+
+
+        // console.log(name, country, age);
+        // document.getElementById("profile").innerHTML = 
+        //             "Name: " + name + "<br>" +
+        //             "Country: " + country + "<br>" +
+        //             "Age: " + age;
+
+        // VARIABLE USED AS A DATA TYPE
+        let student = { name: "Yasin", age: 29, enrolled: true };
+        function plo() {
+            document.getElementById("jo").innerHTML =
+                "Name: " + student.name + "<br>" +
+                "Enrolled: " + student.enrolled + "<br>" +
+                "Age: " + student.age;
+
+        }
+        let carName1 = "Volvo XC60";
+        let carName2 = 'Volvo XC50';
+        document.getElementById("hell").innerHTML = carName1 + "<br>" + carName2;
+
+
+        let answer1 = "It's alright";
+        let answer2 = "He is called 'Johnny'";
+        let answer3 = 'He is called "Johnny"';
+
+        document.getElementById("mp").innerHTML = answer1 + "<br>" + answer2 + "<br>" + answer3;
+
+
+        // IF ELSE
+
+        let age = 18;
+        if (age >= 20) {
+            document.write("you are adult")
+        }
+        else {
+            document.write("you are outage <br>")
+        }
+
+        let number = 11;
+        if (number % 2 == 0) {
+            document.write("the given number is even")
+
+
+        }
+        else {
+            document.write("the given number is odd <br>")
+        }
+
+        let marks = 65;
+        if (marks >= 90) {
+            document.write("Grade A");
+        }
+        else if (marks >= 75) {
+            document.write("Grade B");
+        }
+        else {
+            document.write("Grade C <br>");
+        }
+
+        // NESTED IF
+
+        let maks = 45;
+        if (maks >= 50) {
+            document.write("passed <br>")
+            if (maks >= 90) {
+                document.write("you got 1st position ")
+            }
+            else if (maks >= 65) {
+                document.write("your grade is c")
+
+            }
+            else {
+                document.write("you are improving")
+            }
+
+        }
+        else {
+            document.write("sorry you are failed <br>")
+        }
+
+        // SWITCH
+
+        let day = 3;
+        switch (day) {
+            case 1: document.write("Monday"); break;
+            case 2: document.write("Tuesday"); break;
+            case 3: document.write("Wednesday"); break;
+            default: document.write("Invalid day");
+        }
+
+        let isLoggedIn = true;
+        console.log(isLoggedIn ? "Welcome User" : "Please login");
+
+        let isRaining = false;
+        if (!isRaining) {
+            console.log("Go outside!");
+        } else {
+            console.log("Take an umbrella");
+        }
+
+        // LOOPS
+
+        let cars = ["bmw", "feerari", "lambo", "mercedes", "toyota", "porch", "audi"];
+        cars.push(500);  //push the value of this
+        cars.push(600);
+        cars.push(700);
+        cars.push(800);
+        cars[1] = "yasin"
+        cars[5] = "John mustafa"  //rep;lace the values 
+        cars.pop();
+        cars.pop();
+        cars.pop()       //delete the last value from an array
+
+
+
+
+        let model = "";
+        for (let i = 0; i < cars.length; i++) {
+            model += cars[i] + "<br>";
+        }
+        document.getElementById("lop").innerHTML = model
+
+        let text = "";
+        for (let i = 0; i <= 5; i++) {
+            text = text + i + "<br>"
+        }
+        document.getElementById("tex").innerHTML = text
+
+        let num = "";
+        for (let i = 5; i >= 0; i--) {
+            num = num + i + "<br>"
+        }
+        document.getElementById("nu").innerHTML = num
+
+        let i = 5;
+
+        for (i = 0; i < 10; i++) {
+            // some statements
+        }
+
+        document.getElementById("fix").innerHTML = i;
+
+        // BREAK
+        let d = "";
+        for (let i = 0; i < 10; i++) {
+            if (i == 5) {
+                break;
+            }
+            d += "the number is " + i + "<br>";
+        }
+        document.getElementById("do").innerHTML = d;
+
+        //  LENGTH OF TEXT FIND
+        let t = "abcdefghijklmnopqrstuvwxyz";
+        document.getElementById("t").innerHTML = t.length;
+
+        let myFunction = function (a, b) {
+            let multiply = a * b;
+            let add = a + b;
+            let subtract = a - b;
+            let divide = a / b;
+
+            // Return all results as a single string
+            let resultText =
+                "Multiplication: " + multiply + "<br>" +
+                "Addition: " + add + "<br>" +
+                "Subtraction: " + subtract + "<br>" +
+                "Division: " + divide;
+
+            return resultText;
+        }
+
+        let result = myFunction(4, 3);
+        document.getElementById("fu").innerHTML = "The Results are:<br><br>" + result;
+
+        function multiply(a, b) {
+            return a * b;
+        }
+
+        let resul = multiply(5, 2);
+        document.write("The result is: " + resul);
+
+        //I WANT TO ADD VALUE TO THE FUNCTION THROUGH ARGUMETS AND PARAMETERS
+
+        function showData(name, age) {
+            document.write(" <br>hello my name is ", name, " khan. and my age is ", age, " ");
+        }
+        showData("yasin", 29);
+        showData("mustafa", 19);
+        showData("Asad", 39);
+
+        let stud = {
+            name: "Yasin",
+            age: 25,
+            course: "Software Engineering"
+        };
+
+        document.write("<br>" + stud.name + "<br>" + stud.course + "<br>" + stud.age);
+
+
+        //OBJECTS 
+        const car = { type: "Fiat", model: "500", color: "white" };
+        document.getElementById("ca").innerHTML = car.type + "<br>" + car.model + "<br>" + car.color
+
+        //DATE
+
+        const daa = new Date();
+        document.getElementById("da").innerHTML = daa;
+
+        //ARRAYS
+        let data = ""; // Empty string to store all car names
+const jeep = ["Saab", "Volvo", "BMW"]; // Array of car names
+
+// Loop through the array
+for (let i = 0; i < jeep.length; i++) {
+  data += jeep[i] + "<br>"; // Add each car and a line break
+}
+
+// Display the result inside the HTML element with id="lpg"
+document.getElementById("lpg").innerHTML = data;
+
+
+//if we want to acces funtion inside object
+
+let mot = {
+    name: "jeep",
+    type: "forwell",
+    price: "1 crore",
+    detail: function() {
+        document.write("I have a car " + this.name);
+    }
+}
+
+// Call the function
+
+
+
+
+//javascript sets
+let j = 5;
+let k = 10;
+let sum = j + k;
+
+document.write("The sum of a and b is: " + sum);
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>

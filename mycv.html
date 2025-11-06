@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yasin - MERN Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.resume-container {
+  width: 800px;
+  background: white;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 3px solid #0b3d91;
+  padding-bottom: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #0b3d91;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0b3d91;
+}
+
+.profile h1 {
+  margin: 0;
+  color: #0b3d91;
+  font-size: 28px;
+}
+
+.profile h2 {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.contact-info {
+  text-align: right;
+  font-size: 14px;
+  color: #555;
+}
+
+section {
+  margin-top: 25px;
+}
+
+h3 {
+  color: #0b3d91;
+  border-bottom: 2px solid #0b3d91;
+  padding-bottom: 5px;
+  font-size: 18px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.skills-languages {
+  display: flex;
+  justify-content: space-between;
+}
+
+.skills, .languages {
+  width: 48%;
+}
+
+#downloadBtn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  border: none;
+  background: #0b3d91;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#downloadBtn:hover {
+  background: #0a3377;
+}
+
+  </style>
+</head>
+<body>
+  <div class="resume-container" id="resume">
+    <header>
+      <div class="profile">
+        <img src="https://via.placeholder.com/120" alt="Profile Photo">
+        <div>
+          <h1>Yasin</h1>
+          <h2>MERN STACK DEVELOPER</h2>
+          <p>Works at MX Tech, Swat</p>
+        </div>
+      </div>
+      <div class="contact-info">
+        <p>📧 yasin@email.com</p>
+        <p>📞 +92 300 0000000</p>
+        <p>📍 Swat, Pakistan</p>
+        <p>🔗 linkedin.com/in/yasin</p>
+      </div>
+    </header>
+
+    <section class="summary">
+      <h3>SUMMARY</h3>
+      <p>
+        Highly skilled MERN Stack Developer with 2+ years of experience in designing and developing
+        robust web applications. Proficient in React.js, Node.js, MongoDB, Express.js, and Tailwind CSS.
+        Strong understanding of responsive design and cross-browser compatibility.
+        Passionate about delivering high-quality code, optimizing performance, and building scalable solutions.
+      </p>
+    </section>
+
+    <section class="experience">
+      <h3>EXPERIENCE</h3>
+      <div class="job">
+        <h4>MERN Stack Developer <span>— MX Tech</span></h4>
+        <p><em>Jan 2023 – Present</em></p>
+        <ul>
+          <li>Develop and maintain full-stack web applications using React.js, Node.js, and MongoDB.</li>
+          <li>Design RESTful APIs with Express.js and implement secure authentication systems.</li>
+          <li>Collaborate with UI/UX teams to create responsive front-end interfaces.</li>
+          <li>Ensure code optimization and follow agile methodologies for project delivery.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects">
+      <h3>PROJECTS</h3>
+      <ul>
+        <li><strong>Amazon Clone</strong> — Built full MERN stack e-commerce website (frontend in React.js, backend in Node.js).</li>
+        <li><strong>Portfolio Website</strong> — Personal portfolio built with React and Tailwind CSS.</li>
+      </ul>
+    </section>
+
+    <section class="skills-languages">
+      <div class="skills">
+        <h3>SKILLS</h3>
+        <ul>
+          <li>React.js, Node.js, Express.js, MongoDB</li>
+          <li>Tailwind CSS, HTML5, CSS3, JavaScript (ES6+)</li>
+          <li>RESTful API Development</li>
+          <li>Git, GitHub, VS Code</li>
+          <li>Analytical & Problem-Solving Skills</li>
+        </ul>
+      </div>
+      <div class="languages">
+        <h3>LANGUAGES</h3>
+        <ul>
+          <li>English — ★★★★★</li>
+          <li>Urdu — ★★★★★</li>
+          <li>French — ★★★☆☆</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="education">
+      <h3>EDUCATION</h3>
+      <ul>
+        <li>
+          <strong>BS Software Engineering</strong><br>
+          COMSATS University Islamabad (Abbottabad Campus)<br>
+          <em>2019 – 2023</em>
+        </li>
+        <li>
+          <strong>Intermediate in Pre-Engineering</strong><br>
+          Govt. Post Graduate Jahanzeb College, Swat<br>
+          <em>2017 – 2019</em>
+        </li>
+      </ul>
+    </section>
+
+    <button id="downloadBtn">Download PDF</button>
+  </div>
+</body>
+</html>

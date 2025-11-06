@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yasin Ahmad CV</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      display: flex;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      width: 850px;
+      max-width: 1000px;
+      margin: 30px auto;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    /* Left section */
+    .left {
+      width: 30%;
+      background-color: #0b1c3f;
+      color: white;
+      padding: 20px;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+      margin: 0 auto;
+      display: block;
+      object-fit: cover;
+      border: 3px solid white;
+    }
+
+    .name {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .designation {
+      text-align: center;
+      font-size: 13px;
+      color: #ccc;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 15px;
+      color: #fff;
+      margin: 20px 0 10px;
+      border-bottom: 1px solid #fff;
+      padding-bottom: 5px;
+    }
+
+    .contact-info, .skills, .languages {
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .contact-info a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .progress-bar {
+      background-color: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      height: 6px;
+      margin: 5px 0 10px;
+    }
+
+    .progress {
+      background-color: #1e90ff;
+      height: 100%;
+    }
+
+    /* Right section */
+    .right {
+      width: 70%;
+      padding: 30px 40px;
+    }
+
+    .right h2 {
+      color: #0b1c3f;
+      margin-bottom: 10px;
+    }
+
+    .right h3 {
+      color: #0b1c3f;
+      margin-bottom: 5px;
+      font-size: 16px;
+    }
+
+    .subheading {
+      color: #0b1c3f;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .text {
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .highlight {
+      font-weight: bold;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    ul {
+      margin-top: 10px;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .btn-print {
+      background: #0b1c3f;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      cursor: pointer;
+      border-radius: 5px;
+      position: fixed;
+      top: 10px;
+      right: 10px;
+    }
+
+    @media print {
+      .btn-print {
+        display: none;
+      }
+      body {
+        margin: 0;
+      }
+      .container {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="btn-print" onclick="window.print()">Print / Save PDF</button>
+
+  <div class="container">
+    <!-- Left Section -->
+    <div class="left">
+      <img src="mine.jpg" alt="Profile Picture" class="profile-pic" />
+      <h2 class="name">Yasin Ahmad</h2>
+      <p class="designation">Mern Stack Developer</p>
+
+      <div class="section-title">Contact Details</div>
+      <div class="contact-info">
+        📞 +923411190506 <br />
+        ✉️ <a href="mailto:yasinahmad542@gmail.com">yasinahmad919@gmail.com</a><br />
+        📍 Gumbad Maira, Mingora Swat
+      </div>
+
+      <div class="section-title">Language and Tools</div>
+      <div class="languages">
+        Html:5 <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+        CSS:3 <div class="progress-bar"><div class="progress" style="width:70%"></div></div>
+        JAVASCRIPT <div class="progress-bar"><div class="progress" style="width:75%"></div></div>
+        Tailwind <div class="progress-bar"><div class="progress" style="width:90%"></div></div>
+        REACT.JS<div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+        NODE.JS <div class="progress-bar"><div class="progress" style="width:89%"></div></div>
+        EXPRESS.JS <div class="progress-bar"><div class="progress" style="width:80%"></div></div>
+        MONGO.DB <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+      </div>
+
+      <div class="section-title">Skills</div>
+      <div class="skills">
+        - Software Development<br />
+        - Creative Thinking<br />
+        - Analytical Thinking<br />
+        - Microsoft Office<br />
+        - Team Work<br />
+        - Communication Skills<br />
+        - Collaboration Skills<br />
+        - Problem Solving<br />
+        - Strong Conceptual Skills
+      </div>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right">
+      <div class="section">
+        <h2>Profile</h2>
+        <div class="subheading">Personal Details</div>
+        <p class="text">
+          <strong>Date of Birth:</strong> August 03<sup>rd</sup>, 1999<br/>
+          <strong>Gender:</strong> Male<br/>
+          <strong>Nationality:</strong> Pakistan
+        </p>
+        <p class="text">
+          Recently Software Engineering graduate with fundamental knowledge of software
+          design, development and testing. Seeking to utilize broad educational background
+          with excellent analytical, technical and programming skills to thrive as an
+          entry-level software developer.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Education</h2>
+        <p class="text">
+          <strong>SSC</strong><br />
+          2014 to 2016 (BISE Swat)<br />
+          Swat Children Academy Mingora Swat
+        </p>
+        <br />
+        <p class="text">
+          <strong>FSc (Pre-Engineering)</strong><br />
+          2016 to 2018 (BISE Swat)<br />
+          Govt Post Graduate Jahanzeb College Saidu Sharif Swat
+        </p>
+        <br />
+        <p class="text">
+          <strong>BS (SE), COMSATS University Islamabad, Abbottabad Campus</strong><br />
+          September 2018 – August 2022
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Project</h2>
+        <p class="text">
+          <strong>Farming Association</strong><br />
+          1) Frontend | Bootstrap | JavaScript<br />
+          2) Backend | Laravel | MySQL
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Extra-Curricular Activities</h2>
+        <p class="text"><strong>4 Years</strong></p>
+        <ul>
+          <li>
+            I have been working in Soft Society being an organizer for 4 years in COMSATS
+            University Islamabad, Abbottabad Campus during my bachelor.
+          </li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Languages</h2>
+        <ul>
+          <li>English — (Good)</li>
+          <li>Urdu — (Very Good)</li>
+          <li>Pashto — (Mother Tongue)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Optional JS for printing already added
+  </script>
+</body>
+</html>

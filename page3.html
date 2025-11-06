@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>onchange evenet</h1>
+    <h1 id="show"></h1>
+<select id="country" onchange="changeV()">
+    <option value=""></option>
+    <option value="pak">Pak</option>
+    <option value="ind">Ind</option>
+    <option value="ban">Ban</option>
+    <option value="persian">Persia</option>
+</select>
+
+<script>
+function changeV() {
+    let data = document.getElementById("country").value;
+    document.getElementById("show").innerHTML = data;
+}
+
+function yasin(name, age) {
+  document.write("Hello! My name is " + name + " and my age is " + age+ "<br>");
+}
+
+yasin("Abbas", 26);
+yasin("bilal", 26);
+yasin("shahb", 26);
+yasin("zaid", 26);
+</script>
+
+    
+</body>
+</html>
